@@ -63,7 +63,7 @@ script = ExtResource("2_h2yge")
 transform = Transform3D(0.015, 0, 0, 0, 0.015, 0, 0, 0, 0.015, 0, 0, 0)
 
 [node name="LeftController" type="XRController3D" parent="XROrigin3D" unique_id=425107778]
-tracker = &"left_hand"
+tracker = &"right_hand"
 
 [node name="HandLeftRoot" type="Node3D" parent="XROrigin3D/LeftController" unique_id=1607989519]
 
@@ -71,7 +71,7 @@ tracker = &"left_hand"
 transform = Transform3D(0.01705737, -0.009848077, 0.0034729636, -0.01, -0.017320508, -1.7484555e-09, 0.0030076753, -0.0017364803, -0.019696154, 0.4, 0, -0.1)
 
 [node name="RightController" type="XRController3D" parent="XROrigin3D" unique_id=242361716]
-tracker = &"right_hand"
+tracker = &"left_hand"
 script = ExtResource("4_1bvp3")
 
 [node name="HandRightRoot" type="Node3D" parent="XROrigin3D/RightController" unique_id=2015871596]
