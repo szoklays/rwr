@@ -63,21 +63,16 @@ script = ExtResource("2_h2yge")
 transform = Transform3D(0.015, 0, 0, 0, 0.015, 0, 0, 0, 0.015, 0, 0, 0)
 
 [node name="LeftController" type="XRController3D" parent="XROrigin3D" unique_id=425107778]
-tracker = &"right_hand"
+tracker = &"left_hand"
 
-[node name="HandLeftRoot" type="Node3D" parent="XROrigin3D/LeftController" unique_id=1607989519]
+[node name="HandRightRoot" type="Node3D" parent="XROrigin3D/LeftController" unique_id=2015871596]
 
-[node name="gloves2" parent="XROrigin3D/LeftController/HandLeftRoot" unique_id=1742984502 instance=ExtResource("2_0xm2m")]
-transform = Transform3D(0.01705737, -0.009848077, 0.0034729636, -0.01, -0.017320508, -1.7484555e-09, 0.0030076753, -0.0017364803, -0.019696154, 0.4, 0, -0.1)
+[node name="gloves2" parent="XROrigin3D/LeftController/HandRightRoot" unique_id=316470509 instance=ExtResource("2_0xm2m")]
+transform = Transform3D(-0.01705737, 0.009848077, -0.0034729636, -0.01, -0.017320508, 0, 0.0030076744, -0.0017364818, -0.019696154, -0.4, 0, -0.1)
 
 [node name="RightController" type="XRController3D" parent="XROrigin3D" unique_id=242361716]
-tracker = &"left_hand"
+tracker = &"right_hand"
 script = ExtResource("4_1bvp3")
-
-[node name="HandRightRoot" type="Node3D" parent="XROrigin3D/RightController" unique_id=2015871596]
-
-[node name="gloves2" parent="XROrigin3D/RightController/HandRightRoot" unique_id=316470509 instance=ExtResource("2_0xm2m")]
-transform = Transform3D(-0.01705737, 0.009848077, -0.0034729636, -0.01, -0.017320508, 0, 0.0030076744, -0.0017364818, -0.019696154, -0.4, 0, -0.1)
 
 [node name="TeleportRay" type="RayCast3D" parent="XROrigin3D/RightController" unique_id=1200587669]
 target_position = Vector3(0, 0, -10)
@@ -87,6 +82,11 @@ top_level = true
 visible = false
 mesh = SubResource("CylinderMesh_xe5hk")
 surface_material_override/0 = SubResource("StandardMaterial3D_oeucq")
+
+[node name="HandLeftRoot" type="Node3D" parent="XROrigin3D/RightController" unique_id=1607989519]
+
+[node name="gloves2" parent="XROrigin3D/RightController/HandLeftRoot" unique_id=1742984502 instance=ExtResource("2_0xm2m")]
+transform = Transform3D(0.01705737, -0.009848077, 0.0034729636, -0.01, -0.017320508, -1.7484555e-09, 0.0030076753, -0.0017364803, -0.019696154, 0.4, 0, -0.1)
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1018928598]
 
