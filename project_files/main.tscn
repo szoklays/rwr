@@ -65,19 +65,14 @@ transform = Transform3D(0.015, 0, 0, 0, 0.015, 0, 0, 0, 0.015, 0, 0, 0)
 [node name="LeftController" type="XRController3D" parent="XROrigin3D" unique_id=425107778]
 tracker = &"left_hand"
 
-[node name="HandLeftRoot" type="Node3D" parent="XROrigin3D/LeftController" unique_id=1607989519]
+[node name="HandRightRoot" type="Node3D" parent="XROrigin3D/LeftController" unique_id=2015871596]
 
-[node name="gloves2" parent="XROrigin3D/LeftController/HandLeftRoot" unique_id=1742984502 instance=ExtResource("2_0xm2m")]
-transform = Transform3D(0.01705737, -0.009848077, 0.0034729636, -0.01, -0.017320508, -1.7484555e-09, 0.0030076753, -0.0017364803, -0.019696154, 0.4, 0, -0.1)
+[node name="gloves2" parent="XROrigin3D/LeftController/HandRightRoot" unique_id=316470509 instance=ExtResource("2_0xm2m")]
+transform = Transform3D(-0.005176381, 0.019318515, 0, -0.019318515, -0.005176381, 0, 0, 0, -0.019999998, 0, 0, 0)
 
 [node name="RightController" type="XRController3D" parent="XROrigin3D" unique_id=242361716]
 tracker = &"right_hand"
 script = ExtResource("4_1bvp3")
-
-[node name="HandRightRoot" type="Node3D" parent="XROrigin3D/RightController" unique_id=2015871596]
-
-[node name="gloves2" parent="XROrigin3D/RightController/HandRightRoot" unique_id=316470509 instance=ExtResource("2_0xm2m")]
-transform = Transform3D(-0.01705737, 0.009848077, -0.0034729636, -0.01, -0.017320508, 0, 0.0030076744, -0.0017364818, -0.019696154, -0.4, 0, -0.1)
 
 [node name="TeleportRay" type="RayCast3D" parent="XROrigin3D/RightController" unique_id=1200587669]
 target_position = Vector3(0, 0, -10)
@@ -87,6 +82,11 @@ top_level = true
 visible = false
 mesh = SubResource("CylinderMesh_xe5hk")
 surface_material_override/0 = SubResource("StandardMaterial3D_oeucq")
+
+[node name="HandLeftRoot" type="Node3D" parent="XROrigin3D/RightController" unique_id=1607989519]
+
+[node name="gloves2" parent="XROrigin3D/RightController/HandLeftRoot" unique_id=1742984502 instance=ExtResource("2_0xm2m")]
+transform = Transform3D(0.008452366, -0.018126154, -1.7484554e-09, -0.018126154, -0.008452366, 0, -7.389293e-10, 1.5846388e-09, -0.019999998, 0, 0, 0)
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1018928598]
 
@@ -99,6 +99,7 @@ text = "Enter VR
 [node name="Level" type="Node3D" parent="." unique_id=1527238953]
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="Level" unique_id=1574877778]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.249811e-05, 0.0009300113, -0.00025367737)
 material_override = SubResource("StandardMaterial3D_hhyek")
 mesh = SubResource("PlaneMesh_xe5hk")
 
